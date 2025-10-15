@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+/* Battle Card Hover */
+.battle-card:hover .info {
+  @apply translate-y-0 opacity-100;
+}
+
+.info {
+  @apply translate-y-full opacity-0 transition-all duration-500 flex items-center justify-center rounded-md w-full h-full bg-black/70;
+}
+
+/* Gradient Text */
+.head-text {
+  @apply bg-gradient-to-br from-[#ab6bff] to-[#290a59] bg-clip-text text-transparent;
+}
+
+/* Particle Animation */
+.particle {
+  @apply absolute rounded-full;
+  width: 4px;
+  height: 4px;
+  animation: explode 0.5s ease-out 1;
+}
+
+.sparcle {
+  @apply absolute rounded-full bg-orange-500;
+  width: 100%;
+  height: 100%;
+  animation: sparcle 0.5s ease-in 1;
+}
+
+.container {
+  @apply absolute;
+  transform-origin: center;
+}
+
+/* Keyframes for Particle Animations */
+@keyframes explode {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(var(--x), var(--y)) scale(0); }
+}
+
+@keyframes sparcle {
+  0% { transform: scale(2); opacity: 1; }
+  100% { transform: scale(0); opacity: 0; }
+}
+body {
+  @apply m-0 p-0 box-border;
+  font-family: 'Rajdhani', sans-serif;
+  background-color: #050816;
+  color: white;
+  overflow-x: hidden;
+}
+@theme {
+  --color-siteblack: #131519;
+  --color-siteDimBlack: #191d23;
+  --color-siteViolet: #7f46f0;
+  --color-siteWhite: #9eacc7;
+
+  --font-rajdhani: 'Rajdhani', sans-serif;
+
+  --background-astral: url('/src/assets/background/astral.jpg');
+  --background-saiman: url('/src/assets/background/saiman.jpg');
+  --background-eoaalien: url('/src/assets/background/eoaalien.jpg');
+  --background-panight: url('/src/assets/background/panight.jpg');
+  --background-heroImg: url('/src/assets/background/hero-img.jpg');
+  --background-landing: url('/src/assets/background/landing.jpg');
+}

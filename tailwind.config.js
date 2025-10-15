@@ -1,0 +1,30 @@
+// tailwind.config.js
+
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./src/**/*.{js,jsx,ts,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        siteblack: '#131519',
+        siteDimBlack: '#191d23',
+        siteViolet: '#7f46f0',
+        siteWhite: '#9eacc7',
+      },
+      fontFamily: {
+        rajdhani: ['Rajdhani', 'sans-serif'],
+      },
+      backgroundImage: {
+        'astral': "url('/src/assets/background/astral.jpg')",
+        'saiman': "url('/src/assets/background/saiman.jpg')",
+        'eoaalien': "url('/src/assets/background/eoaalien.jpg')",
+        'panight': "url('/src/assets/background/panight.jpg')",
+        'hero-img': "url('/src/assets/background/hero-img.jpg')",
+        'landing': "url('/src/assets/background/landing.jpg')",
+      },
+    },
+  },
+  plugins: [],
+};
